@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">UTS</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="uts_title">UJIAN AKHIR SEMESTER GENAP TAHUN AKADEMIK 2024/2025</string>
+    <string name="back">kembali</string>
+    <string name="name_label">Nama : %1$s</string>
+    <string name="nim_label">NM : 411231174</string>
+    <string name="gallery_text">Gallery</string>
+    <string name="act_a">Act A</string>
+    <string name="act_b">Act B</string>
+    <string name="act_c">Act C</string>
+    <string name="act_d">Act D</string>
+    <string name="activity_gallery">Activity Gallery</string>
+    <string name="second_activity">Second Activity</string>
+    <string name="back_to_gallery">Back to Gallery</string>
+</resources>
